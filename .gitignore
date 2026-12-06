@@ -34,3 +34,6 @@ se2.txt
 Thumbs.db
 Desktop.ini
 *.lnk
+
+# 本地辅助脚本（推送工具，不进仓库）
+推送到GitHub.bat
