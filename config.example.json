@@ -1,0 +1,34 @@
+{
+    "x":  2962,
+    "y":  184,
+    "opacity":  0.92,
+    "scale":  1,
+    "width":  380,
+    "panelHeight":  200,
+    "maxStrikes":  3,
+    "hotkeyStrike":  196676,
+    "hideAfterSave":  true,
+    "topmost":  true,
+    "showHeader":  true,
+    "title":  "圣堂武僧",
+    "level":  "Lv.4",
+    "subtitle":  "海潮地穴",
+    "subLevel":  "Lv.5",
+    "tasks":  [
+                  {
+                      "text":  "开启 传送点。",
+                      "done":  true,
+                      "doneAt":  1796574275
+                  },
+                  {
+                      "text":  "前往 水声之渊 天赋点",
+                      "done":  false
+                  },
+                  {
+                      "text":  "前往 沉寂海岸。",
+                      "done":  false
+                  }
+              ],
+    "dark":  true,
+    "accent":  4890367
+}

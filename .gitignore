@@ -1,0 +1,36 @@
+# 构建缓存（build.bat 会自动生成）
+.gocache/
+.gotmp/
+
+# 编译产物：仓库只放源码，exe 由 build.bat 生成
+*.exe
+*.pdb
+
+# 运行时产物
+suspension.log
+suspension-error-*.log
+
+# 个人配置（任务清单、位置、透明度等都是本机数据）
+# 想分享一份模板见 config.example.json
+suspension.json
+
+# 调试/自检截图与重定向输出
+t1_before.png
+t2_row0_done.png
+t3_row1_done.png
+t4_after_drag.png
+t5_after_undo.png
+t6_all_done.png
+*.png
+!preview.png
+so.txt
+se.txt
+so2.txt
+se2.txt
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+*.lnk
